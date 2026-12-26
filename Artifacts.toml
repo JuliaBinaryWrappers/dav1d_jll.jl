@@ -1,160 +1,160 @@
 [[dav1d]]
 arch = "aarch64"
-git-tree-sha1 = "44b72c59fa12cf1b0fc11b4e12363ca8da716459"
+git-tree-sha1 = "3387f616c66c4a53b1dd9793c1cc8d1f7c19a10f"
 os = "macos"
 
     [[dav1d.download]]
-    sha256 = "2db7962eebbafe84eb085e20e2993217d28883f24935aa38c79eb4d0bc450fb9"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.aarch64-apple-darwin.tar.gz"
+    sha256 = "38d77af569c792877c965fdd501a920b37d508b6f3df79bb3b49922045216d88"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-apple-darwin.tar.gz"
 [[dav1d]]
 arch = "aarch64"
-git-tree-sha1 = "0fbaa965c010d941431c96b6ebd59cac226a7954"
+git-tree-sha1 = "689a841aa6a2f631302b0532a29a69afdea6a217"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "8aade5c7481b1f04e3a64c44a5528d97dfa5f6154a9ab9559b1c4bc40852516a"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.aarch64-linux-gnu.tar.gz"
+    sha256 = "59fccbf080eb94674663074b11e453a92617703e28a08b38dab86db92b4618b9"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-linux-gnu.tar.gz"
 [[dav1d]]
 arch = "aarch64"
-git-tree-sha1 = "b869c0abf6a2ad0cfe45dfe05f5bab0afb12018c"
+git-tree-sha1 = "cbce7cf5076425d25b897f189e087fc9204ee220"
 libc = "musl"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "540e6f5663f43264c5ae8410efbf26fc8c929d8b5b0a4f3b2453f97ee3cfc0f9"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.aarch64-linux-musl.tar.gz"
+    sha256 = "62594205ca8bdd5e43af09302b9e7987de8ab7bc280f2b5388cf6ddfeb467b34"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-linux-musl.tar.gz"
 [[dav1d]]
 arch = "aarch64"
-git-tree-sha1 = "9354a424a05839845578a6de97189e4148c77704"
+git-tree-sha1 = "bd214326119999b27e971a2227317ac2c41d6ecc"
 os = "freebsd"
 
     [[dav1d.download]]
-    sha256 = "843da82faa6ab0e5a8b6affbe561c05ab9ff2e25c6093522cb820900b5e4067e"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "267e403ae3c2d0e13df8dc7f8d21112b69c85ba5d9dc75502373a29384f11f52"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-unknown-freebsd.tar.gz"
 [[dav1d]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e5a802b21beb271727a96de4bbdc89591aa8db6f"
+git-tree-sha1 = "a4d6e35d0f79bc8a1f9dadb5ecb9dcf303d5047f"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "a7bb2204403423be4853dd28fc5e816102624ea294a81277c1a1ee986b279a6e"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "068b9c024ce1860bc823380ced17fbb9148cecb993d2e70cb55de6ce2475c016"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv6l-linux-gnueabihf.tar.gz"
 [[dav1d]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "960528ed7dda61e994e451ae418511b8b20c48a3"
+git-tree-sha1 = "ca562762248a907e2e856f6edddd8257ffe03069"
 libc = "musl"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "e15517d4ba9d62eccbd38ddf4e5fa3ac044af709bf72bae9c74738457f4c5e51"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "16e428f1fa3530bf73260a19a87ca75bbd30ee6e069967618504fa16881eed68"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv6l-linux-musleabihf.tar.gz"
 [[dav1d]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5d8a8a9cf8653e2153d6d003ae733de831cb00be"
+git-tree-sha1 = "94c04461b407365b6a5a7c8a9fdde115cdb8258b"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "f0bd57a4da641666a655554ee2c085e1240f88462dfa886bd0df1ebc0168523a"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "ee86926659dbd477532ccf408c3b0533bfedde097b686f1de09dd152f92c9755"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv7l-linux-gnueabihf.tar.gz"
 [[dav1d]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5e5561b3b43917d0c69e4d1a00a05cfa61d28164"
+git-tree-sha1 = "2daaa88a9664c3f22980d176699afb4eccdea700"
 libc = "musl"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "26f562f40d3dedf0aafbe62c1de8b2d64e24b69ce753bde040082588a982cf02"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "262bc3ffaa2f4a3ca8d481823209f9bdf855b21494fa8473611fb95cb1b6e8d9"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv7l-linux-musleabihf.tar.gz"
 [[dav1d]]
 arch = "i686"
-git-tree-sha1 = "923abc5cb7da495a195f2af2811a6ab5d542020e"
+git-tree-sha1 = "d09fa87a594627c5e6b9eac3ff6dfb7dcdc71242"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "c5a0993f9612533fb9e63c5034ccd4a38afabde8cc3767da087c7018560ef9e3"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.i686-linux-gnu.tar.gz"
+    sha256 = "816e2dbf39a7160e7d9159498ba817ec7de57ed7e12e867769ccf585e85d8488"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-linux-gnu.tar.gz"
 [[dav1d]]
 arch = "i686"
-git-tree-sha1 = "4e86f17f5a5c0639da11cc6459e85b1feff0ab4b"
+git-tree-sha1 = "6d351366675311cdb031c30107bc30bec1ebd916"
 libc = "musl"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "59f359bd148a2782a4bc0b5799be918c6647083cbc0d6d0ecb5b44100504051d"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.i686-linux-musl.tar.gz"
+    sha256 = "a13f6c356904a4d3eba556a3ac60d8cd3b9a2e4460beb8cbb68c30b600551c82"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-linux-musl.tar.gz"
 [[dav1d]]
 arch = "i686"
-git-tree-sha1 = "9f4165315167b3961e656bb94a3ee3732ce659e4"
+git-tree-sha1 = "2bca76da681de77a43e43c1a80d8a060ab871242"
 os = "windows"
 
     [[dav1d.download]]
-    sha256 = "114566e66582fce2dd174e1c5e5aac51bb15f833525e36de5f83f8189b60d2af"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.i686-w64-mingw32.tar.gz"
+    sha256 = "401cf0bc5fa07216da9a7dc63893aca96c29fd3de18d06f2e927ce591f865ff8"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-w64-mingw32.tar.gz"
 [[dav1d]]
 arch = "powerpc64le"
-git-tree-sha1 = "9f7feb32ce22dcdf73a3724294c0bb1ed84d6cd5"
+git-tree-sha1 = "3dddeef8121f24158b5588fc016fbaa204ae9e7b"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "70426ac908dfde9bebee241224eb3f2cb3bd3e7b56a004f18f378c55e8f97bff"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "61a738b38bc66e5468d9e260841a4e69ffd412627a48edd257d04554b595cf80"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.powerpc64le-linux-gnu.tar.gz"
 [[dav1d]]
 arch = "riscv64"
-git-tree-sha1 = "49fd3db29e1a76c6e188b118bbc7e2fa4b085fd0"
+git-tree-sha1 = "4175e7e7e9d2f1e1db5ffd10aaa4e6d1b15324c4"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "6cc4aa64114b65805ab9d7ab72090acd99e85b49ec5d99a326c31c33743ebe9a"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.riscv64-linux-gnu.tar.gz"
+    sha256 = "52feec89fa83e031a64796c762ea97143d29f3ea54a6e2733af4726dc76d1b4f"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.riscv64-linux-gnu.tar.gz"
 [[dav1d]]
 arch = "x86_64"
-git-tree-sha1 = "d907e295c316b17f18122427e7ed5fccd80c556d"
+git-tree-sha1 = "2a84b7165a5c8a5363626b1d42078aaea999eb0e"
 os = "macos"
 
     [[dav1d.download]]
-    sha256 = "fd704be5467a7dcc0c931124f297547eb8f9d2b21876545b87e2720e48868e20"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.x86_64-apple-darwin.tar.gz"
+    sha256 = "7e1775856bba7f9d900671322843dce565c8b0f570c386b447f955124fbfe9d2"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-apple-darwin.tar.gz"
 [[dav1d]]
 arch = "x86_64"
-git-tree-sha1 = "c81c9cb4ebf0a250d3078ef79f07c2b97cdec5b8"
+git-tree-sha1 = "fc2816dca4c147cc9891e0e8de71295cd614feb3"
 libc = "glibc"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "e44e4a2c764b5fcdf6e73b4d915718a32cc3ddfa46bd7a909e5d5db0d3bddf31"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.x86_64-linux-gnu.tar.gz"
+    sha256 = "ee4d96fbee9530e504b5fc21f598bd979c8edeba79a35e373841ae802a0385c0"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-linux-gnu.tar.gz"
 [[dav1d]]
 arch = "x86_64"
-git-tree-sha1 = "179a2ff0a3af658b5bc50e2da9ff8303c3f2c58b"
+git-tree-sha1 = "499ce772167a896bc6a91bbd5c924967ae5809d9"
 libc = "musl"
 os = "linux"
 
     [[dav1d.download]]
-    sha256 = "62f98cb2b473385f3219329a72dd6ef26b5d93bd796e57feb309fc5ddfe623d8"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.x86_64-linux-musl.tar.gz"
+    sha256 = "74a384134ad1aeabfc89bdb1f0d21608925391b6c991b26b7f6019336f97b0e9"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-linux-musl.tar.gz"
 [[dav1d]]
 arch = "x86_64"
-git-tree-sha1 = "ba8b84746d9f95159511593489d626ab8526135e"
+git-tree-sha1 = "d96e47f69e747df74422fe90dfc4f3c82df4b52c"
 os = "freebsd"
 
     [[dav1d.download]]
-    sha256 = "d0cddd362753691239209774d6ea64d404bdbdf280323657a57cef759ef2e9e1"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "fab54fbc0ac0133e9c114600db37c86ea1e14ed956408ca59b68247719860703"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-unknown-freebsd.tar.gz"
 [[dav1d]]
 arch = "x86_64"
-git-tree-sha1 = "b08a7fad8d8da1ea28ca556aa7b1d6f9a17c2d8d"
+git-tree-sha1 = "970fadc695b7ca05f445a2e7ae8dbd51a8f487eb"
 os = "windows"
 
     [[dav1d.download]]
-    sha256 = "b3568c4b8141d45b890e0021611ad8dffe5bef41fdde9a3b2184b6cdd6936a34"
-    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.5.5+0/dav1d.v1.5.5.x86_64-w64-mingw32.tar.gz"
+    sha256 = "b2b664cccd43963c871a89f0e165cca866254c517ba31b5abeea99cb3e736327"
+    url = "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-w64-mingw32.tar.gz"
